@@ -1,0 +1,370 @@
+FARMING
+
+*all farming should take longer.*
+*seeds should be worth more*
+*seed extraction for non-seed producing plants should be considered*
+*plant biomes should be looked at for temperature, ie tropical versus temperate versus colder*
+
+*irl underground ecosystems are typically stable over the season*
+*humans typically raid and trade after planting*
+*following the above, dwarves are most active after planting*
+*thus plants underground should be summer-autumn planted.*
+*cave plants being limited by season in vanilla implies that caverns do recieve some type of input from the surface*
+
+*'average' crops should take between 1.5 to 2.5 season to grow.*
+*faster crops should still take the better part of a season*
+
+*tropical plants should be planted in fall and fallow in summer, 1 harvest possible, slow grow*
+*temperate plants should be planted in spring and fallow in winter, 2 crops possible*
+*tundra plants should be planted in summer and fallow by winter, grow faster*
+*cave plants should be planted in summer and fallow in spring, or else planted all year and takes time to grow*
+	-can cavern plants be specified to grow on certain cave levels?-
+
+
+
+- Fertilizing a farm plot requires floor(plot_size / 4) + 1 potash
+- There are 1008 GROWDUR units in a season. Defaults to 300. 
+- Crops will sometimes be displayed as red in the field listing. This means that planting the crop would be fruitless, as it will not survive long enough to be harvested
+	- (due to it not being plantable during the next season). Note that this will only happen if your dwarves actually know that the crop will die,
+
+
+Underground
+
+- mushrooms grow fast, others grow slow.-
+- ideally you fall into 'plant a slow grower, then offseason grow a fast one'-
+- all underground crops have a modest value of 4, not the highest but not the lowest-
+
+    Cave wheat			-slow, 2.25 season-				-summer/fall/winter-
+    Quarry bush			-slow, 5.5 season grow-			-year round-
+
+    Pig tail			-normal, 1.65 season grow-			-summer/fall/winter-
+    Sweet pod			-normal, 1.65 season grow-			-summer/fall/winter-
+
+    Plump helmet		-fast, 1.25 season grow-			-winter/spring/summer-
+    Dimple cup			-fast, 0.80 season grow-			-fall/winter/spring-
+
+- Dwarves should be used to trying to squeeze value from space.  A synergy of crop rotation-		-the idea is that fall is the 'time in between', and spring is the 'fallow season', such as a overwinter season exists in DF-
+	-cave wheat (summer) to dimple cup (spring) back to cw-
+	-only quarry bush-		-you think thats too slow?  ideally itd take 3-5 years, but I dont want to do that to the player-
+	-pig tail (summer) to plump helmet (winter)-
+
+
+ABOVE GROUND
+
+- split into 'general biome'-
+- cold biomes grow faster plants, in general, and hot biomes grow slower plants, in general.-
+
+
+	muck root	-any wetland-	-value 1-	-1.4 season-	-spring/summer/fall-	-value 1-	-swamp whiskey-		-probably 1 harvest-
+		-is whiskey, which implies a grain, liked for its spindlyness.  its probably not proper whiskey.  basing it on ginger, 4-6 for small (better tasting), 8-10 seasonths for mature.-	-thus it takes a long time to grow and has poor value-
+
+	prickle berry	-all land-	-value 1-	-2.5 season-		-spring/summer/fall-	-prickle berry wine-	-1 harvest-
+		-basing this loosely on raspberries.  ranges come from 3 season to 2 years, depending on the varient and how you start it-		-going to use the lower end based on the low value of the plant-
+
+	bloated tuber	-any wetland-	-value 2-	-1.25 season-	-spring/summer/fall-	-tuber beer-	-2 harvest-
+		-is a fictional tuber of nondescript nature. liked for their stout shape.-	-estimates for tuber growth are 3-4 month for fast rooted and 4-6 month for more complex, better tasting-
+
+*	strawberry		-all land-	-value 2-	-0.85 season-	-spring/summer-		-strawberry wine-	-2 harvest-
+		-so bushes will tend to produce fruit without needing to be demolished.  should we use the lower thresholds of grow time?  ask the player to grow a whole bush every year?  limit their season but use the fruit growth time?-	-earliglow-	-4-8 weeks cycle-
+
+*	longland grass	-all land-		-value 2-	-2 season-		-fall/winter/spring-		-longland beer-		-1 harvest-
+		-fictional grass, shorter growdur than cave wheat-	-going to base it on overwintering grain, planted in fall and harvested in summerish-
+
+*	rat weed		-all land-	-value 1-	-3 season-	-year round-	-sewer brew-
+		-liked for its hanging leaves-	-not edible-	-assuming its some kind of perrenial-	-1-2 years, basing this off a mildly poisonous plant-
+
+	fisher berry	-all land-	-value 2-	-0.85 season-	-spring/summer-		-fisher berry wine-	-2 harvest-
+		-found by water-	-should be fast to grow-
+
+	rope reed		-all land-	-value 2-	-2.5 seasons-	-summer/fall/winter-	-1 harvest-	-river spirits-
+		-found by water-	-water reeds typically get cut during the drier seasons, winter, 1 time a year-		-in giving mountains farm plants, fiber producing plants, or at least normal ones, should be skipped-
+
+	blade weed		-all land-	-value 2-	-1.75 season-	-spring/summer/fall-
+		-used for green dye-	-seeds edible-	-like for triangular leaves-	-basing it on a fern, shy of half a year-
+
+	hide root		-all land-	-value 1-	-6 seasons-		-year round-
+		-presumably named because it 'tans' a material red-		-seed cookable-	-dye-	-some dyes seem to take up to 5 years-
+
+*	silver barb		-all land-	-evil-	-value 1-	-4 seasons-		-year round-
+		-used for silver dye-		-seed cookable-		-woad grows in 2 years-
+
+	sun berry		-all land-	-good-	-value 3-	-2.5 seasons-	-summer/fall/winter-
+		-sun berries are not fruit berries, but part of the plant-	-most expensive booze in game-
+
+	whip vine		-all land-	-savage-	-value 3-	-0.75 season-	-summer/fall-	-2 harvest-
+		-second most expensive booze-	-most expensive flour-	-basing it on maypop, bloom early summer to late fall-
+
+
+
+Garden Plants
+
+
+	artichoke	-temperate grassland-	-value 2-	-1.75 season-	-spring/summer/fall-	-1 harvest-
+		-8–10 weeks-	-Ideal outdoor temperatures range from 45°F to 85°F. Extended heat above 85°F causes the buds to open prematurely, destroying their tenderness-
+	
+	caper		-any desert/grassland-	-value 2-	-6 season-		-all year-		-increase yield?-
+		-its a bush-	-3-4 years to grow-		-harvest may through september-
+	
+	cucumber	-tropical plains and dry broadleaf-		-value 2-	-0.8 season-	-spring/summer/fall-	-probably 3 harvests-
+		-cucumis sativus, as per raws-		-50-70 days, wants at least 75f temp-	-feb, may, sep plantings, according to gemini-
+
+	eggplant	-tropical plains and dry broadleaf-		-value 2-		-1.25 season-		-summer/fall/winter-		-2 harvests-
+		-late spring or fall because the intense summer heat causes the flowers to drop without producing fruit. In these zones, you can often harvest eggplants well into November or December-	-100 to 120 days-
+
+	HORNED_MELON	-any tropical-		-value 2-		-1.25 season-	-spring/summer/fall-	-2 harvests-
+		-cucumis metuliferus-		-late spring early fall-		-4 months-
+
+	muskmelon		-any temperate, tropical plains, tropical dry broadleaf-	-value 2-	-1.25 season-	-spring/summer/fall-
+		-cucumis melo-	-3-4 month-		-when in doubt I should error on the side of the player, for instance with biome-
+
+	pepper		-any tropical-		-value 2-	-1.65 season-	-spring/summer/fall/winter	-2 harvest a year-
+		-60 to 90 days from transplanting to reach maturity for green harvesting, and 90 to 150 days to fully ripen to yellow or red-		-those are red peppers in the graphic, personally the move might be to put a second pepper in-	-tropical, all year-
+
+	squash		-any tropical-		-value 2-		-0.75 season-	-summer/fall-	-2 harvest-
+		-very sensitive to frost-	-basing this one yellow crookneck-	-45-60 days-
+
+	tomato		-tropical dry jungle-	-value 2-	-1.25 season-	-spring/summer/fall-	-2 harvest-	
+		-100-120 days-	-modest temp requirements-
+
+	tomatillos		-tropical plains, dry jungle-	-value 2-	-0.9 season-	-spring/summer/fall-	-probably 2 harvest-
+		-mexican husk melons-		-75-100 days-
+
+	watermelon		-any tropical-	-value 2-		-1 season-	-spring/summer/fall-	-probably 2 harvest-
+		-citrullus lanatus-		-70-100 days-
+
+	Winter melon		-any tropical-	-value 2-	-1.4 season-	-spring/summer/fall-	-2 harvest-
+		-4 to 5 month-
+
+	passionfruit		-any tropical-	-value 2-	-3.5 season-	-spring/summer/fall/winter-
+		-18 to 24 months from seed-		-spring to fall in california-		-it takes roughly 2 to 3 months for the green fruit to mature-
+
+	grape			-any temperate-		-value 2-		-2 season-		-spring/summer/fall-	-make grape more expensive?-
+		-growing season lasts roughly 150 to 180 frost-free days.-		-harvest ccurs in September and October, roughly 3 to 4 months after flowering.-	-they take 5 years to reach full production-
+
+	cranberry		-any temperate, tundra/taiga-		-value 2-	-2.25 season-	-winter/spring/summer-		-overwinter that thing!-
+		-growing season spring through autumn, actively flowering from June to August and ripening its fruit by late summer.-	-requires 2-3 years to reach productivity, though berries appear in first-
+
+	bilberry		-any temperate, tundra/taiga-		-value 2-		-1.25 season-		-summer/fall-		-1 harvest-
+		-growing from late spring to early autumn-		-2 years to productive plant-	-Flowers emerge between April and July, taking about 3 to 4 months-
+
+	blueberry		-any temperate, tundra/taiga-		-value 2-		-1.35 season-		-spring/summer/autumn-		-maybe 2 harvest-
+		-2-3 years to grow, 5-6 to mature fully-		-early spring-late autumn-		-2 month from flower to ripe-
+
+	blackberry		-any temperate-		-value 2-		-6 seasons-		-spring/summer/fall/winter-
+		-takes 2 years to fruit-	-late spring to early winter fruit-
+
+	raspberry		-any temperate-		-value 2-		-6 seasons-		-spring/summer/fall/winter-			-one of my personal favorite crops in df, due to being brewable, easy to spot in a list, and readily available for embrk-
+		-takes 2 years to fruit-	-late spring to early winter fruit-
+
+	pinnapple		-any tropical-		-value 2-	-6 seasons-		-spring/summer/fall/winter-
+		-appear to legit take 18-24 months to mature-		-grow fastest during summer, go dormant for winter-
+
+	asparagus		-any temperate-		-value 2-	-2.5 season-	-fall/winter/spring-		-overwinter it-
+		-2-3 years to mature, then crop every spring-
+
+	beet			-temperate grassland-	-value 2-		-1.1 season-		-spring/summer/fall-		-2 harvest-
+		-50 to 90 days-		-typically a spring and a fall harvest-
+
+	cabbage			-any temperate-		-value 2-		-1.35 season-		-spring/summer/fall-		-probably 2 harvest-
+		-100-120 days-		-2 harvests a year-
+
+	wild carrot		-any temperate-		-value 2-		-0.55 season-		-spring/fall-		-2 plantings, almost unique in that it skips summer entirely-		-also a consideration is plant gathering of wild specimens, they need a window to collect-
+		-nelson, 60 to 75 days-		-2 harvests-
+
+	cassava			-any tropical-		-value 2-		-3.25 season-		-spring/summer/fall/winter-		-we cant simulate leaf and root harvesting, it's all plucked.-
+		-also called yuca, til-		-leaves mature after 70 days, and will continuously ripen-		-8 to 12 months for root, which is the part we're farming-		-interestingly, after about 14 months, the root grows tough and woody-
+
+	parsnip			-any temperate-		-value 2-		-1.6 season-	-spring/summer/fall-
+		-100 to 140 days, plus a few weeks to 'sweeten'-
+
+*	potato			-all land-		-value 2-		-1 season-		-spring/summer/fall-		-2 harvests-
+		-solanum tuberosum-		-70-135 days, depending on what time of year youre harvesting-
+
+	radish			-any temperate-	-value 2-		-0.75 season-	-spring/summer/fall-		-3 harvest, 4 is greedy-		-lower value-
+		-30 days - 70 days-		-probably going to nerf the real numbers, in a somewhat rare move-
+
+	sweet potatoe	-any tropical-	-value 2-		-1.25 season-	-spring/summer/fall-		-2 harvests-
+		-sensative to frost-	-planted in spring/summer-	-matures in august-november-	-90-150 days, varies-
+
+	turnip			-any temperate-	-value 2-		-0.55 season-	-spring/fall-		-2 plantings, almost unique in that it skips summer entirely-
+		-30-60 days-	-doesnt like heat-		-2 harvests-
+
+	maize		-any tropical-		-value 2-		-2 season-		-spring/summer/fall-
+		-Teosinte-		-170 days, no frost-	-the precursor to corn-		-other domestic corn grows faster, at lower temperatures-		-170 days-
+
+	quinoa		-any temperat-		-value 2-	-1.75 season-	-spring/summer/fall-
+		-150 days-	-early spring to early fall-
+
+*	kaniwa		-any temperate-		-value 2-	-1.5 season-		-spring/summer/fall-
+		-Thrives in cold, highly arid, high-altitude alpine conditions (typically 3,500 to 4,500 meters above sea level).-		-95 to 150 days-		-tolerates salty, sandy, alkaline, and acidic soils well-
+
+	pendant amaranth		-any tropical-	-value 2-		-1.3 season-	-spring/summer/fall-	-2 harvest, maybe 1 if slow-
+		-120-180 days-	-'cascading flower growths'-		-will die at first frost-
+
+	blood amaranth		-any tropical-		-value 2-		-1.25 season-	-summer/fall-		-1 harvest-
+		-strictly annual-	90-120 days-
+
+	purple amaranth		-any tropical-		-value 2-		-0.8 season-	-spring/summer-		-2 harvest-
+		-60 to 90 days-		-harvested at maturity and often before for its greens-		-not at all frost tolerant-
+
+	pearl millet		-any tropical-	-value 2-		-1 season-		-summer/fall-
+		-prefers soil of over 70f-	-70-100 days-
+
+	white millet		-any temperate--why?-	-value 2-		-1 season-	-summer/fall-
+		-proso millet or broomcorn millet-		-60 to 100 days-
+
+*	finger millet		-any temperate-		-value 2-		-1.25 season-	-summer/fall-
+		-drought resistant-		-altituide tolerant-	-100 to 130 days-
+
+	foxtail millet		-any temperate-		-value 2-		-0.9 season-	-summer/fall-	-probably 1 harvest-
+		-hot weather-		-60 to 90-
+
+	fonio			-tropical savanna-		-value 2-		-1.5 season-	-summer/fall/winter-
+		-west african-		-60 to 150 days-		-apparantly a fast growing crop is commonly used, with a slow growing crop behind it-		-summer planting-
+
+	teff			-tropical grassland-	-value 2-	-1.5 season-		-summer/fall/winter-
+		-horn of africa-	-also grown in midwest usa-		-60 to 150 days-	-wants 1 cycle a year-
+
+	flax		-tropical gassland/savanna--why?-		-value 2-		-1 season-		-spring/summer-
+		-90 to 100 days-	-cool season crop-		-definitely seems like a temperate crop-		-doesnt want a second crop-
+
+	jute		-any tropical-		-value 2-			-1.25 season-		-spring/summer-
+		-wants moonson levels of wet-		-100-120 days-		-planted in spring-		-harvesting for fiber occurs at 120 days before the maturity of the plant in autumn-
+
+	hemp		-any temperate-		-value 2-		-2 season-		-spring/summer/autumn-
+		-5 to 8 months-		-still takes as long as 4 months even under indoor growing conditions-
+
+	cotton		-any tropical-		-value 2-		-2 season-		-spring/summer/autumn-
+		-Gossypium hirsutum-	-150 to 180 days-	-wants well drains, deep soil-		-not frost resiliant-
+
+	ramie		-any tropical-		-value 2-		-0.85 season-		-year round-		-4 but maybe 5 but probably 4 harvests-
+		-china grass-		-year round harvesting, every 60 days-		-pollination in mid-late autumn-		-4 to 5 'crops' per year-
+
+	kanef		-any tropical-		-value 2-			-2.25 season-		-spring/summer/fall-
+		-Hibiscus cannabinus-		-fiber crop-		-120-150 for just fiber-		-150-200 for seed and fiber-		-short day plant, meaning it slows down when the day shortens-
+
+	papyrus sedge		-any tropical wetlands-		-value 2-		-1 season-		-year round-		-tweaked to fall more into line with other plants, still a well above average 3.7 or so harvest a year-
+		-Spring to early autumn is ideal time-	-THE paper plant-		-6 to 8 week between continuous optimal tropical harvest-		-8-12 months to grow from seed-
+
+	barley		-all land-		-value 2-		-2 season-		-winter/spring/summer-
+		-60 to 90 for summer varient-		-up to 120 for overwintering-
+
+	buckwheat		-tropicl dry jungle-	-value 2-		-1.5 season-	-spring/summer/fall-
+		-90 days-		-warm season crop-		-either 12 weeks or after first frost-
+			-Note that this plant, along with the tomato, is only found in worlds with poles and a Medium or Large size, since it's unique to the Tropical Dry Broadleaf forest biome which only generates under those conditions due to a bug. -  que, is true?-
+
+	oats		-any temperate-		-value 2-		-1.5 season-		-spring/summer/fall-
+		-either planted in spring for fall or fall for greens for utility use such as winter field cover, foraging for livestock, or such-		-120 days-
+
+	rye			-all land-		-value 2-		-2.25 season-			-winter/spring/summer-			-tweaked to allow for an offseason-
+		-Secale cereale-	-Winter Cereal Rye-		-planted in fall for next summer's crop-		-250-280 days-
+
+	sorghum		-tropical grassland/savanna-	-value 2-		-1.5 season-	-spring/summer/fall-
+		-sorghum bicolor-	-90 to 140, depending on if its for grain or sweeter products-		-perenial in tropical regions, annual in temperate-
+
+	rice		-any tropical-		-value 2-		-year round-		-1.75 season-		-probably 2 harvest-
+		-Oryza sativa-		-2 cultivations-		-120-150 days-		-depends on water-
+
+*	single-grain wheat		-tropical grassland/savanna-	-value 2-		-1.1 season-		-spring/summer-
+		-einkorn wheat/Triticum monococcum-		-'ancient grain'-		-spring planted: 100 days-		-overwinter: 8 months-		-probably meant for mediterranean conditions, not 'tropical' conditions, as the grain dislikes that much heat-	-like cooler air from altituide-
+				-if given to mountains, should overwinter instead-
+
+	two-garain wheat		-tropical grassland/savanna-		-value 2-		-1.75 season-		-spring/summer/fall-
+		-emmer wheat/Triticum dicoccum-		-120-150 days-		-specifically a cool weather crop, grown in highlands when tropical-		-more season-locked than native tropical plants-
+
+	soft wheat		-tropical grass/savanna-		-value 2-		-1 season-		-spring/summer-
+		-Triticum aestivum-		-cool season crop-		-100-130 days-	-fast growing variants used to avoid hottest months-	-highlands to avoid hottest areas-		-planted in a cycle between corn/soy/etc as an offcycle-
+
+	durum		-tropical grassland/savanna-		-value 2-			-1.5 season-		-spring/summer/fall-
+		-Triticum durum-		90-120 days-		-spring-fall-	-traditional meditterranean crop-
+
+	spelt		-any temperate-		-value 2-		-2 season-			-winter/spring/summer-
+		-triticum spelta-		-winter or spring variant-		-apparantly most common is overwinter crop-		-150 days of growth, more for overwinter-		-plant mid-fall, harvest late summer-
+
+
+
+SEEDLESS GARDEN PLANTS
+they dont provide seeds when grown, and must be traded for or gathered with herbalism
+
+
+	peanut	-tropical plains-	-tropical broadleaf-	-value 2-	-1.4 season-	-summer/fall-
+		-peanuts are actual tubules on the base of the roots of small single stalk plants-		-110-150 days-	-april to midautumn-
+
+	red bean		-any temperate-		-value 2-	-1.25 season-	-spring/summer/fall-	-2 harvest-
+		-adzuki bean-	-may to octobre-	-3-4 months-		-short day plant, only flowers when the daylength is less than 12 hours-
+
+	soybean		-any temperate-		-value 2-	-1.1 season-		-spring/summer/fall-		-cookable only-		-2 harvests-
+		-edamame-		-80 to 120 days-	-shorter length means green soy-
+
+	spinach		-any temperate-		-value 2-		-0.5 seasons-	-spring/fall-	-2 distinct periods-
+		-25-50 days-	-spring and autumn-
+
+	urad bean	-any tropica-		-value 2-		-1.9 season-	-year round-	-trying to ackwardly squeeze this into 2 single seasons isnt going to work, so we extend its growdur and make it year round-
+		-frost sensitive-	-60 to 120 days-	-sown in june/july-		-sown again in oct/nov-
+
+	celery		-any temperate-		-value 2-		-1.75 season-		-spring/summer/fall-
+		-130 to 160 days-		-overwinters in hotter areas-		-planted late summer to harvest early fall-
+
+	chicory		-any temperate-		-value 2-		-1 season-		-spring/summer/fall-		-planted in spring for summer or early fall for end of fall-
+		-both flowers and roots are used-		-75 to 90 days-		-tolerates frost-
+
+	garden cress		-any temperate-		-value 2-		-spring/fall-		-2 plantings, almost unique in that it skips summer entirely-
+		-40-50 days-		-2 crops-
+
+	lettuce				-any temperate, tropical plains, dry jungle-		-value 2-		-1 season-		-spring/summer/fall-		-2 harvests-
+		-many varients-		-60-75 days-	-2 harvests-	-wants cool temperatures-
+
+	rhubarb		-any temperate-		-value 2-		1.25 season-		-spring/summer/fall-
+		-perennial-		-spring (heavier) and fall harvest-		
+
+	lesser yam		-any tropical-		-value 2-		-3.1 season-		-all year-
+		-8 to 9 month-		-spring to winter-
+
+	purlple yam		-any tropical-		-value 2-		-3.1 season-		-all year-
+		-8 to 10 month-		-spring to winter-
+
+	white yam		-any tropical-		-value 2-		-2.5 season-		-spring/summer/fall-
+		-7 to 9 month-		-spring to late fall-
+
+	bambara groundnut		-tropical plains, dry junle-		-value 2-		-1.5 season-		-fall/winter/spring-
+		-can be harvested for seeds on a continual basis-		-the foodstuff takes 120 to 150  days-	-sub saharan africa-		-planted in november-
+
+	string bean			-any temperate-		-value 2-	-0.75 season-	-spring/summer/fall-	-3 harvests-
+		-60-100 day-		-planted in succession from spring to august-
+
+	broad bean			-any temperate-		-value 2-		-2 season-		-fall/winter/spring-		-overwintered for 'mild' winters-
+		-either spring to fall-	-or fall for spring-	-5 to 6 months-
+
+	bitter vetch		-any tropical-		-value 2-	-0.75 season-		-spring/summer-		-2 harvest-
+		-aka goya melon-	-60-75 days-	-continuous harvest through the summer-
+
+	chickpeas		-any tropical-		-value 2-		-1.9 season-		-spring/summer/fall/winter-		-2 harvest-		-tweaked up growdur-
+		-90-120 days-	-can be spring or fall planted, apparently meant to be either or not both-
+
+	cowpea		-tropical grassland-		-value 2-	-1.25 season-		-summer/fall-
+		-60-100 day-		-late spring to early autumn-
+
+	garlic		-any temperate-		-value 2-		-2.25 season-		-fall/winter/spring-		-tweaked for the sake of gatherers-
+		-overwinters-		-8 to 9 month-		-late fall planting-
+
+	lentil		-all main-		-value 2-		-1.25 season-		-spring/summer-
+		-early spring plant for summer harvest-	-80-130 days-
+
+	mung bean	-any tropical-	-value 2-		-1.25 season-		-spring/summer/fall-	-2 harvest-
+		60 to 120 days-		-closer to 120 for foodstuff-		-appears to be continuous in tropical climes-		-can be grown with no soil for quick edible srpouts-
+
+	onion		-any temperate-	-value 2-		-1.75 season-		-year round-		-2 harvest, probably not 3-
+		-spring or fall planting-		-80-150 days, longer for our purposes-
+
+	pea		-any temperate-		-value 2-			-0.5 season-		-spring/fall-
+		-pisum sativum-		-50-70 day-		-2 cycles, spring and fall planting-
+
+	alfalfa		-all land-		-value 2-		-0.75 season-		-spring/summer/fall-		-tweaked growdur to be more in line-	-expect 3 harvests-
+		-early spring to late fall-		-continuous every 30-45 days-
+
+	red spinach		-all land-		-value 2-	-0.6 season-	-spring/summer-		-2 harvest-		-in tropical, it is shorter lived than temperate due to its method of photsynthesis-
+		-spleen amaranth or red spinach-		-40-60 days-	-cut rather than uprooted in hot areas-		-spring to early fall in temperate-
+
+	elephant-head amaranth		-any tropical-		-value 2-	-1 season-		-year round-		-3 harvests-
+		-no frost resistance-		-in tropical, can be planted year round-		-120 days each cycle-
+

@@ -1,0 +1,260 @@
+***Subterranean plants***
+- These plants live in the caverns and grow without sun.
+
+
+Underground
+
+- mushrooms grow fast, others grow slow.-
+- ideally you fall into 'plant a slow grower, then offseason grow a fast one'-
+- all underground crops have a somewhat high vanilla value of 4, not the highest but not the lowest-
+- underground plants will be average value, +1 for rarity, -1 for being weird and blandish-
+
+
+    Cave wheat			-slow, 2.25 season-				-summer/fall/winter-
+    Quarry bush			-slow, 5.5 season grow-			-year round-				-value 3-
+
+    Pig tail			-normal, 1.75 season grow-			-summer/fall/winter-
+    Sweet pod			-normal, 1.75 season grow-			-summer/fall/winter-
+
+    Plump helmet		-fast, 1 season grow-			-winter/spring/summer-		-2 harvests-
+    Dimple cup			-fast, 0.75 season grow-			-fall/winter/spring-	-up to 3-
+
+- Dwarves should be used to trying to squeeze value from space.  A synergy of crop rotation-		-the idea is that fall is the 'time in between', and spring is the 'fallow season', such as a overwinter season exists in DF-
+	-cave wheat (summer) to dimple cup (spring) back to cw-
+	-only quarry bush-		-you think thats too slow?  ideally itd take 3-5 years, but I dont want to do that to the player-
+	-pig tail (summer) to plump helmet (winter)-
+
+
+
+
+***Below is a list of plants that have had their biome moved to either exclusively mountains or to include mountains.***
+- Mountains are harsh.  Windy, colder than lower elevation on the same latituide, and often of poor drainage.
+- A design choice was made to limit crop availibility in mountains.
+- Mountains want crops that can thrive in reasonably hot and cold biomes, because mountains make no distinction based on temp.
+- Mountain crops need to be wind and frost resistant.  Soil acidity helpful.
+
+
+	strawberry		-any temperate-	-mountain-		-value 2-	-0.75 season-	-spring/summer-	-2 harvest-
+
+	fisher berry	-all land-	-mountain-	-value 1-	-0.75 season-	-spring/summer-		-2 harvest-
+
+	rat weed		-all land-	-mountain-	-value 1-	-2.25 season-	-year round-									-give syndrome for tummyache/stomach cramps
+
+	whip vine		-all land-	-savage-	-mountain-	-value 4-	-0.75 season-	-summer/fall-	-2 harvest-		-flour is its big draw-
+
+	wild carrot		-any temperate-	-mountain-	-value 2-		-0.55 season-		-spring/fall-		-2 plantings, almost unique in that it skips summer entirely-
+
+	potato			-all land--mountain-		-value 2-		-1 season-		-spring/summer/fall-		-2 harvests-		-tolerate heat at or above 85, the minimum for mountain-
+
+	finger millet		-any temperate-	-mountain-		-value 2-		-1.25 season-	-summer/fall-							-one of the best profiles so far for all-weather mountain growing-
+
+	barley		-all land-	-mountain-	-value 2-		-2 season-		-winter/spring/summer-											-grown in the himilayas-
+
+	spinach		-any temperate-	-mountain-	-value 2-		-0.5 seasons-	-spring/fall-	-2 distinct periods-				-doable in hotter mountains with effort, and even low tech effort-
+
+	lentil		-all main-	-mountain-		-value 2-		-1.25 season-		-spring/summer-									-90f temp limit, cold resistant, native to mountainous regions-
+
+	garlic		-any temperate-	-mountain-		-value 2-		-2.25 season-		-fall/winter/spring-
+
+
+
+SEEDLESS MOUNTAIN
+
+	blade weed		-all land-	-mountain-	-value 3-	-1.75 season-	-spring/summer/fall							-only green dye and cooked-		-light green, green isnt 'rare', many biomes-
+
+	
+
+
+
+***below plants have had a biome shift, or had edits made to their materials/growths/etc beyond growing time***
+
+
+	prickle berry	-ANY_TEMPERATE-	-TAIGA-	-TUNDRA-	-value 1-	-2.5 season-		-spring/summer/fall-		-cold weather bush-
+
+	hide root		-ANY PLAINS-	-WET-		-value 3-	-6 seasons-		-year round-							-not unique red, found in many places, long grow-
+
+	white millet	-ANY_TROPICAL-	-value 2-		-1 season-	-summer/fall-										-according to what im reading this is strictly a warm weather plant-
+
+	flax		-TEMPERATE gassland/savanna-		-value 2-		-1 season-		-spring/summer-					-what im reading suggests limited heat resistance and much more cool weather adaptation-
+
+	jute		-TROPICAL SAVANNA AND DRY FOREST-		-value 2-			-1.25 season-		-spring/summer-
+
+	ramie		-ANY TROPICAL FOREST-		-value 1-		-0.85 season-		-year round-		-4 but maybe 5 but probably 4 harvests-		-grows like a weed, limit it to small areas-
+
+	rye			-ANY TEMPERATE-	-TUNDRA-	-value 2-		-2.25 season-			-winter/spring/summer-					-poor heat tolerance, but very hardy plant in general-
+
+	rice		-TROPICAL FRESHWATER, GRASSLANDS-		-value 2-		-year round-		-1.75 season-		-probably 2 harvest-		-irrigation, such as it exists in DF, is laughable-
+
+	longland grass	-ANY_TEMPERATE-		-value 2-	-2 season-		-fall/winter/spring-		-longland beer-		-1 harvest-
+
+
+
+***Below is the plants that have not had any changes to their biome or materials/growths/etc***
+
+	muck root	-any wetland-	-value 1-	-1.4 season-	-spring/summer/fall-	-value 1-	-probably 1 harvest, maybe 2 on good year-
+
+	bloated tuber	-any wetland-	-value 1-	-1.25 season-	-spring/summer/fall-	-tuber beer-	-2 harvest-
+
+	rope reed		-all land-	-value 2-	-2 seasons-	-summer/fall/winter-	-1 harvest-
+
+	sliver barb		-all land-	-evil-	-value 4-	-4 seasons-		-year round-					-rare color and evil and slow to grow means more valuable-
+
+	sun berry		-all land-	-good-	-value 5-	-2.5 seasons-	-summer/fall/winter-			-bumped up the value by 1, the booze is already most valuable in game-		-sunshine addiction syndrome?-
+
+	artichoke	-temperate grassland-	-value 2-	-1.75 season-	-spring/summer/fall-
+
+	caper		-any desert/grassland-	-value 3-	-6 season-		-all year-		-increase yield?--i might either have to make duplicate growths or else increase value-
+
+	cucumber	-tropical plains and dry broadleaf-		-value 2-	-0.85 season-	-spring/summer/fall-	-3 is possible-
+
+	eggplant	-tropical plains and dry broadleaf-		-value 3-		-1.25 season-		-summer/fall/winter-		-2 harvests-		-unique-ish dye, lilac color-
+
+	HORNED_MELON	-any tropical-		-value 2-		-1.25 season-	-spring/summer/fall-	-2 harvests-
+
+	muskmelon		-any temperate, tropical plains, tropical dry broadleaf-	-value 2-	-1.25 season-	-spring/summer/fall-	-same family as cantelope-
+
+	pepper		-any tropical-		-value 1-	-1.65 season-	-spring/summer/fall/winter	-2 harvest a year-		-growing all year is cool, we cant do specific harvesting or time the harvest for specific fruit colors, value down-
+
+	squash		-any tropical-		-value 2-		-0.75 season-	-summer/fall-	-2 harvest-
+
+	tomato		-tropical dry jungle-	-value 3-	-1.25 season-	-spring/summer/fall-	-2 harvest-					-apparently due to a bug the world must be at least 'medium' in size and have at least 1 pole to generate dry jungle, value up-
+
+	tomatillos		-tropical plains, dry jungle-	-value 2-	-0.9 season-	-spring/summer/fall-	-probably 2 harvest-
+
+	watermelon		-any tropical-	-value 2-		-1 season-	-spring/summer/fall-	-2 harvest-
+
+	Winter melon		-any tropical-	-value 2-	-1.75 season-	-year round-		-freq 50-	-2 harvest-
+
+	passionfruit		-any tropical-	-value 3-	-3.5 season-	-spring/summer/fall/winter-							-long grow, value up-
+
+	grape			-any temperate-		-value 4-		-2.25 season-		-spring/summer/fall-							-grape has a strong global/cultural niche as king of wine--wild grapes would be sour and probably tat for wine-
+
+	cranberry		-any temperate, tundra/taiga-		-value 2-	-2.25 season-	-winter/spring/summer-				-native to cold mountainous areas, but not heat tolerant-
+
+	bilberry		-any temperate, tundra/taiga-		-value 2-		-1.25 season-		-summer/fall-				-probably an arguement to be made for this being mountain crop, leave be because its not heat tolerant-
+
+	blueberry		-any temperate, tundra/taiga-		-value 2-		-1.35 season-		-spring/summer/autumn-		-quick berries should be lower value, in general-	-used in dye-
+
+	blackberry		-any temperate-		-value 3-		-6 seasons-		-spring/summer/fall/winter						-slow grow more value-	-lavander dye-
+
+	raspberry		-any temperate-		-value 4-		-6 seasons-		-spring/summer/fall/winter-						-dye-
+
+	pinnapple		-any tropical-		-value 4-	-6 seasons-		-spring/summer/fall/winter-							-slow grow-	-leaf dye-
+
+	asparagus		-any temperate-		-value 2-	-2.5 season-	-fall/winter/spring-		-overwinter it-
+
+	beet			-temperate grassland-	-value 2-		-1.1 season-		-spring/summer/fall-		-2 harvest-		-ai is so eager to tell me how I could make plants grow in mountains instead of if they could lol-	-these could not naturally-
+
+	cabbage			-any temperate-		-value 1-		-1.35 season-		-spring/summer/fall-		-probably 2 harvest-	-commercially costs less, ai seems to really promote the alternative vitamins it has-
+
+	cassava			-any tropical-		-value 3-		-3.25 season-		-spring/summer/fall/winter-							-not frost tolerant, no mountain-
+
+	radish			-any temperate-	-value 1-		-0.75 season-	-spring/summer/fall-		-3 harvest, 4 is greedy-
+
+	sweet potatoe	-any tropical-	-value 2-		-1.25 season-	-spring/summer/fall-		-2 harvests-
+
+	turnip			-any temperate-	-value 2-		-0.55 season-	-spring/fall-		-2 plantings, almost unique in that it skips summer entirely-
+
+	maize		-any tropical-		-value 2-		-2 season-		-spring/summer/fall-
+
+	quinoa		-any temperate-		-value 2-	-1.75 season-	-spring/summer/fall-										-very heat sensitive-
+
+	kaniwa		-any temperate-		-value 2-	-1.5 season-		-spring/summer/fall-									-bad with low altituide and heat-
+
+	pendant amaranth		-any tropical-	-value 2-		-1.3 season-	-spring/summer/fall-	-2 harvest, maybe 1 if slow-
+
+	blood amaranth		-any tropical-		-value 2-		-1.25 season-	-summer/fall-		-1 harvest-
+
+	purple amaranth		-any tropical-		-value 2-		-0.8 season-	-spring/summer-		-2 harvest-
+
+	pearl millet		-any tropical-	-value 2-		-1 season-		-summer/fall-
+
+	foxtail millet		-any temperate-		-value 2-		-0.9 season-	-summer/fall-	-probably 1 harvest-	-while its warm blooded, it cant handle extended heat, and grows fast enough to be planted in temperate-
+
+	fonio			-tropical savanna-		-value 2-		-1.5 season-	-summer/fall/winter-
+
+	teff			-tropical grassland-	-value 2-	-1.5 season-		-summer/fall/winter-
+
+	hemp		-any temperate-		-value 2-		-2 season-		-spring/summer/autumn-
+
+	cotton		-any tropical-		-value 2-		-2 season-		-spring/summer/autumn-
+
+	kenaf		-any tropical-		-value 1-			-1.25 season-		-spring/summer/fall-	-2 harvest-					-fiber plant-
+
+	papyrus sedge		-any tropical wetlands-		-value 2-		-1 season-		-year round-								-the OG paper plant-	-retains value of 2 instead of 1-
+
+	buckwheat		-tropical dry jungle-	-value 3-		-1.5 season-	-spring/summer/fall-								-tropical dry jungle is one of the rarer biomes--value up-
+
+	oats		-any temperate-		-value 2-		-1.5 season-		-spring/summer/fall-
+
+	sorghum		-tropical grassland/savanna-	-value 2-		-1.5 season-	-spring/summer/fall-
+
+	single-grain wheat		-tropical grassland/savanna-	-value 2-		-1.1 season-		-spring/summer-
+
+	two-garain wheat		-tropical grassland/savanna-		-value 2-		-1.75 season-		-spring/summer/fall-
+
+	soft wheat		-tropical grass/savanna-		-value 1-		-1 season-		-spring/summer-								-grown as a 'filler' crop-
+
+	durum		-tropical grassland/savanna-		-value 2-			-1.5 season-		-spring/summer/fall-
+
+	spelt		-any temperate-		-value 2-		-2 season-			-winter/spring/summer-
+
+	parsnip			-any temperate-		-value 2-		-1.6 season-	-spring/summer/fall-
+
+
+
+
+***SEEDLESS CROPS***
+- These crops dont produce seeds when grown and harvested, and must be traded for or bought-
+
+
+
+	peanut	-tropical plains-	-tropical broadleaf-	-value 3-	-1.4 season-	-summer/fall-
+
+	red bean		-any temperate-		-value 2-	-1.25 season-	-spring/summer/fall-	-2 harvest-
+
+	soybean		-any temperate-		-value 2-	-1.1 season-		-spring/summer/fall-		-cookable only-		-2 harvests-
+
+	urad bean	-any tropical-		-value 2-		-1.9 season-	-year round-
+
+	celery		-any temperate-		-value 2-		-1.75 season-		-spring/summer/fall-
+
+	chicory		-any temperate-		-value 2-		-1 season-		-spring/summer/fall-
+
+	garden cress		-any temperate-		-value 2-		-spring/fall-		-2 plantings, almost unique in that it skips summer entirely-
+
+	lettuce				-any temperate, tropical plains, dry jungle-		-value 2-		-1 season-		-spring/summer/fall-		-2 harvests-
+
+	rhubarb		-any temperate-		-value 2-		1.25 season-		-spring/summer/fall-
+
+	lesser yam		-any tropical-		-value 2-		-3.1 season-		-all year-
+
+	purple yam		-any tropical-		-value 2-		-3.1 season-		-all year-
+
+	white yam		-any tropical-		-value 2-		-2.5 season-		-spring/summer/fall-
+
+	bambara groundnut		-tropical plains, dry junle-		-value 2-		-1.5 season-		-fall/winter/spring-
+
+	string bean			-any temperate-		-value 2-	-0.75 season-	-spring/summer/fall-	-3 harvests-
+
+	broad bean			-any temperate-		-value 2-		-2 season-		-fall/winter/spring-
+		-either spring to fall-	-or fall for spring-	-5 to 6 months-
+
+	bitter vetch		-any tropical-		-value 2-	-0.75 season-		-spring/summer-		-2 harvest-
+
+	chickpeas		-any tropical-		-value 2-		-1.9 season-		-spring/summer/fall/winter-		-2 harvest-	
+
+	cowpea		-tropical grassland-		-value 2-	-1.25 season-		-summer/fall-
+
+	mung bean	-any tropical-	-value 2-		-1.25 season-		-spring/summer/fall-	-2 harvest-
+
+	onion		-any temperate-	-value 2-		-1.75 season-		-year round-		-2 harvest, probably not 3-
+
+	pea		-any temperate-		-value 2-			-0.5 season-		-spring/fall-
+
+	alfalfa		-all land-		-value 2-		-0.85 season-		-spring/summer/fall-		-tweaked growdur to be more in line-	-expect 3 harvests-			-while specific varients are tolerant in mountain, no one type can ring all three bells at once-
+
+	red spinach		-all land-		-value 2-	-0.6 season-	-spring/summer-		-2 harvest-																		-not built for all three conditions to qualify for mountain-
+
+	elephant-head amaranth		-any tropical-		-value 1-	-1 season-		-year round-		-3 harvests-
+

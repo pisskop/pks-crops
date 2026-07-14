@@ -1,0 +1,55 @@
+PLANT CHANGELOG
+
+---Release Version---
+
+
+- TIPS FOR GETTING STARTED -
+
+- this mod doesnt especially care when it is loaded, but since it changes crops, it should be loaded after anything else that changes crops.  Should be loaded before pks mod, in case it makes changes to crops as well in the future.
+- bring a few extra seeds, crops take longer to grow and that means it takes longer to get extra seeds by growing crops.
+- use herbalism to jumpstart your seed supply with local crops, even in the caverns.
+- if you intend to grow a crop, its almost always a good idea to plant it for every season its available.
+- some crops work very well in rotation.  Planting one in the summer and overwinting another is a great strategy to save on space.
+- this mod delays but ultimately does not stop your fort from reaching a tipping point of resource scarcity.
+- underground crops grow slower, and may be less valuable compared to above ground crops now.
+- Mountains can grow a limited set of above ground crops.
+- Some crops are worth more than others, and their dyes, flours, and alcohol products will reflect that as well.
+- Flour is a great way to buffer the value of your food.
+- hunting and butchering are ways to keep your fort fed in between harvests, before you get into the new ebb and flow of things.
+- So is commanding a squad to kill wildlife.
+- Selling paper and books might be valuable to you as well, if youre already committed to growing significant crops for the task.
+
+
+- The plant notes.txt document records my initial proposed changes to the plants that can be grown or gathered.  The 'plants second draft' document is a second draft.
+- The philosphy behind the plants is that they should match their real-world counterparts closely as possible, with ajustments made to crudely 'balance' them to one another and for the sake of gameplay.
+    - Examples include lowering a growdur of a plant to allow more time for herbalists to collect it in the wild or shifting the growing season slightly to make it impossible to get a second (or third, in some cases) harvest.
+	- Other clear examples are when dealing with perennials, bushes, trees, or shrubs.  Plants that, in the real world, require a 'growing period' of over a year before budding, fruiting, or producing, have to be allotted for.  Dwarves harvest the whole plant.
+
+- In regards to subterranean plants, the design was such that dwarves plant a non-mushroom, then grow a mushroom in the 'off season'
+
+- plant value, as indicated in the notes, is largely an arbitray indicator of how valuable the products will be.
+  - 1 is low, 2 is average, 3 is elevated, 4 is high, and 5 will be 'godly'
+  - plants will be worth more if they produce a dye, less if they grow in many biomes.
+  - plants will be worth more if they take a long time to mature, less if they can be harvested many times a year.
+  - plant products will be worth more or less as the plant is worth more or less.
+  - flour and dye will be worth 10*value of the plant.
+  - The floor for flour and dye is the vanilla standard of 20 buck per unit.
+  - Seeds will be worth 2x the plant's value, plus 1 buck per 'dye' 'flour' 'oil' or 'thread' they produce.
+    - in this way players should be able to sell excess seeds for some money, or mill them for more.
+  - frequency will range from 25 to 75, depending on how many biomes a plant grows within, and how rare the plant is*
+  - cluster size is moved around some, though there's no more logic to it than, 'it makes them slightly different'.  all plants in vanilla come in clusters of 5.
+
+
+  - Ive added crops to the mountain biome.  It should be a limited list.
+	- requirements for being growable in mountains:
+		- light frost tolerant.
+		- heat tolerant up to 85^f and 30^c.
+		- poor soil tolerant, including drainage, salinity, and acidity.
+		- wind tolerant.
+
+	- mountains in the game represtent the whole breadth of mountain biomes.  tropical, desert, cold, equatorial, frozen, so crops have to be able to withstand it all.
+
+	- Underground plants generally grow slower than above ground plants, and begin their 'cycle' in the summer, as opposed to temperate's 'spring' and tropical's 'winter' starts.
+	- underground crops desire a rotation:  slow-gowing crops in the begining of the cycle and fast growing mushroom planted after.
+
+--- Version 1.1---
