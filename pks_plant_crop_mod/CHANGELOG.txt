@@ -18,6 +18,8 @@ PLANT CHANGELOG
 - hunting and butchering are ways to keep your fort fed in between harvests, before you get into the new ebb and flow of things.
 - So is commanding a squad to kill wildlife.
 - Selling paper and books might be valuable to you as well, if youre already committed to growing significant crops for the task.
+- Crop data is available in the raws, in brackets to the right of each raw entry.  Searching for the plant in question will take you to it.
+	-Included in each bracket set:  How long to grow, what seasons it will not grow in, what changes were made to specific tokens within the plant, and any general notes-
 
 
 - The plant notes.txt document records my initial proposed changes to the plants that can be grown or gathered.  The 'plants second draft' document is a second draft.
@@ -53,3 +55,6 @@ PLANT CHANGELOG
 	- underground crops desire a rotation:  slow-gowing crops in the begining of the cycle and fast growing mushroom planted after.
 
 --- Version 1.1---
+
+- Moved Rath Weed from 2.25 season to 1.25 season.
+- TODO:  make seperate mod that adds in the various seeds to everything.

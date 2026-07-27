@@ -85,7 +85,7 @@ plant_pk_crop_edit_fantasy
 	[DRINK:LOCAL_PLANT_MAT:DRINK]
 
 	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
-		[MATERIAL_VALUE:6]											-4 as normal, +1 for paper, +1 for thread-
+		[MATERIAL_VALUE:5]											-4 as normal, +1 for thread-
 		[EDIBLE_VERMIN][EDIBLE_COOKED]
 
 	[SEED:pig tail seed:pig tail seeds:0:0:1:LOCAL_PLANT_MAT:SEED]
@@ -144,7 +144,7 @@ plant_pk_crop_edit_fantasy
 	[MILL:LOCAL_PLANT_MAT:MILL]
 
 	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
-		[MATERIAL_VALUE:4]
+		[MATERIAL_VALUE:5]									-4 as normal, +1 for flour-
 		[EDIBLE_VERMIN]
 		[EDIBLE_COOKED]
 
@@ -206,7 +206,7 @@ plant_pk_crop_edit_fantasy
 	[EXTRACT_BARREL:LOCAL_PLANT_MAT:EXTRACT]
 
 	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
-		[MATERIAL_VALUE:4]
+		[MATERIAL_VALUE:6]												-4 as normal, +1 for sugar, +1 for syrup-
 		[EDIBLE_VERMIN][EDIBLE_COOKED]
 
 	[SEED:sweet pod seed:sweet pod seeds:2:0:1:LOCAL_PLANT_MAT:SEED]
@@ -495,9 +495,9 @@ plant_pk_crop_edit_fantasy
 
 
 [CUT_PLANT:WEED_RAT]
-[PLANT:WEED_RAT]												-mountain-	-value 1-	-2.25 season-	-year round-	-give syndrome for tummyache/stomach cramps-	-freq 75-
+[PLANT:WEED_RAT]												-mountain-	-value 1-	-1.25 season-	-year round-	-give syndrome for tummyache/stomach cramps-	-freq 75-
 	[NAME:rat weed][NAME_PLURAL:rat weed][ADJ:rat weed]
-	[GROWDUR:2268][VALUE:1]
+	[GROWDUR:1260][VALUE:1]
 
 	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
 		[MATERIAL_VALUE:1]
@@ -760,7 +760,7 @@ plant_pk_crop_edit_fantasy
 		[MATERIAL_VALUE:9]										-8 as normal, +1 for savage-
 
 
--PLANT:HERB_VALLEY-											-as of now, these can only be gathered as mature plants on-site or traded for-
+-PLANT:HERB_VALLEY-												-as of now, these can only be gathered as mature plants on-site or traded for-
 -PLANT:BULB_KOBOLD-												-however, its generally worth the effort to buy/collect them, as they are quite valuable-
 
 
